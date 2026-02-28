@@ -1,0 +1,1471 @@
+UnDo
+MF1C
+Y#&w
+#include "Hal/DOD.c"
+#include "ctocil.h"5
+#include ".h"5
+// 5
+int5
+Func(
+Func(
+Func()5
+Func(int a,)5
+Func(int a, int )5
+Func(int , int )5
+Func(int valentina, int )5
+Func(int valentina, )5
+!Func(int valentina, short hazel,)5
+2Func(int valentina, short hazel, long long doggyt)5
+    
+     
+    return 12;5
+    return 2;5
+    return ;5
+1Func(int valentina, short hazel, long long doggy)5
+0    int valentina, short hazel, long long doggy)5
+!    short hazel, long long doggy)5
+    int valentina, 5
+Func(
+    int valentina,
+    short hazel,
+    long long doggy)
+    return 42;
+&    PREC_ADD,            // ltr: * / %5
+!    PREC_ADD,            // ltr: 5
+4#define PRATT_PARSER(name) void name(Parser *parser)5
+/#define PRATT_PARSER(name) name(Parser *parser)5
+    // 
+%    return Expr_MakeLiteral(Peek(-1))5
+&    return Expr_MakeLiteral(Peek(-1));5
+-    return Expr_MakeLiteral(Peek(parser,-1));5
+'    Lexer_PrintToken(Peek(parser, -1));5
+    prefixRule(parser);5
+void5
+Bvoid Pratt_ParsePrecedence(Parser *parser, Precedence precedence);5
+=Pratt_ParsePrecedence(Parser *parser, Precedence precedence);5
+    
+!    Return Expr_MakeBinary(NULL,)5
+"    Return Expr_MakeBinary(NULL, )5
+#    Return Expr_MakeBinary(NULL, );5
+1    TokenType tokenType = Peek(parser, -1)->type;5
++    TokenType tokenType = Peek(parser, -1);5
+&    TokentokenType = Peek(parser, -1);5
+'    Token tokenType = Peek(parser, -1);5
+#    Token token = Peek(parser, -1);5
+%    Token optoken = Peek(parser, -1);5
+/    ParseRule *rule = Pratt_GetRule(tokenType);5
+&    ParseRule *rule = Pratt_GetRule();5
+%    Token opToken = Peek(parser, -1);5
+&    Token 8opToken = Peek(parser, -1);5
+#    return Expr_MakeBinary(NULL, );5
+%    return Expr_MakeBinary(NULL, op);5
++    return Expr_MakeBinary(NULL, opToken,);5
+8    Pratt_ParsePrecedence(parser, rule->precedence + 1);5
+,    return Expr_MakeBinary(NULL, opToken, );5
+        return;5
+        infixRule(parser);5
+        
+        expr.5
+        expr->as.5
+        expr->as.binary.5
+#        expr->as.binary.left = left5
+        
+    }5
+	    left;5
+    return left;5
+	    left;5
+    left5
+    retrun left5
+    retun left5
+    return left5
+         Lexer_PrintToken(token);5
+'    Lexer_PrintToken(Peek(parser, -1));5
+    Lexer_PrintTokens(&lexer);5
+    //5
+1    // Pratt_ParsePrecedence(&parser, PREC_NONE);5
+.    Pratt_ParsePrecedence(&parser, PREC_NONE);5
+/    VPratt_ParsePrecedence(&parser, PREC_NONE);5
+4    // Expr *expr = Parser_ParseExpression(&parser);
+5    // Expr_Visit(expr, MakeVisitor("bin/sexpr.so"));5
+    // printf("\n");5
+1    Expr *expr = Parser_ParseExpression(&parser);5
+2    Expr *expr = gParser_ParseExpression(&parser);5
+1    Expr *expr = Parser_ParseExpression(&parser);5
+.    Pratt_ParsePrecedence(&parser, PREC_NONE);5
+4    Expr *Pratt_ParsePrecedence(&parser, PREC_NONE);5
+    
+    printf("%p\n",)5
+    printf("%p\n", expr)5
+    printf("%p\n", expr;)5
+    printf("%p\n", expr)5
+    printf("%p\n", expr);5
+        
+        printf()5
+        
+        printf("Err.")5
+&        printf("Err: No prefix rule.")5
+(        printf("Err: No prefix rule.\n")5
+        LE
+)        printf("Err: No prefix rule.\n");5
+&        Lexer_PrintToken(Token *token)5
+        Lexer_PrintToken()5
+:        Lexer_PrintToken(Peek(Parser *parser, u64 offset))5
+2        Lexer_PrintToken(Peek(parser, u64 offset))5
+*        Lexer_PrintToken(Peek(parser, -1))5
+)        printf("Err: No prefix rule.\n");5
+!        // if (infixRule == NULL)
+        // {
+         //     // NOTE: Error. ?
+        //     return;
+        // }5
+            return;5
+)        printf("Err: No prefix rule.\n");
++        Lexer_PrintToken(Peek(parser, -1));
+)        printf("Err: No prefix rule.\n");
++        Lexer_PrintToken(Peek(parser, -1));
+-            printf("Err: No prefix rule.\n");5
+&            printf("Err: No rule.\n");5
+        
+        printf()5
+        
+        Tok5
+        
+&        Lexer_PrintToken(Token *token)5
+        Lexer_PrintToken(token)5
+K    [TOKEN_NUMBER]            = {Pratt_Number, NULL,         PREC_PRIMARY},5
+H    [TOKEN_STAR]              = {NULL,         Pratt_Binary, PREC_MULT},5
+G    [TOKEN_PLUS]              = {NULL,         Pratt_Binary, PREC_ADD},5
+:    // [TOKEN_]              = {NULL,  NULL,   PREC_NONE},5
+:    [TOKEN_EOF]           = {NULL,     NULL,   PREC_NONE},5
+>    [TOKEN_EOF]           = {NULL,         NULL,   PREC_NONE},5
+D    [TOKEN_EOF]           = {NULL,         NULL,         PREC_NONE},5
+;    [TOKEN_EOF]           = {NULL,         NULL,         },5
+	        {
+	        {
+	        {
+	        {
+;    Expr *expr = Pratt_ParsePrecedence(&parser, PREC_NONE);5
+7    Expr *expr = Pratt_ParsePrecedence(&parser, PREC_);5
+;    Expr *expr = Pratt_ParsePrecedence(&parser, PREC_ASSI);5
+                            
+)    return Pratt_ParsePrecedence(parser,)5
+.    return Pratt_ParsePrecedence(parser, COMM)5
+4    return Pratt_ParsePrecedence(parser, PREC_COMMA)5
+5    return Pratt_ParsePrecedence(parser, PREC_COMMA);5
+?    return Pratt_ParsePrecedence(parser, PREC_COMMA); // Note: 5
+<    return Pratt_ParsePrecedence(parser, PREC_COMMA); // N: 5
+@    return Pratt_ParsePrecedence(parser, PREC_COMMA); // NNOTe: 5
+?    return Pratt_ParsePrecedence(parser, PREC_COMMA); // NOTe: 5
+?    return Pratt_ParsePrecedence(parser, PREC_COMMA); // NOTE: 5
+>    return Pratt_ParsePrecedence(parser, PREC_COMMA); // NOTE 5
+>    return Pratt_ParsePrecedence(parser, PREC_COMMA); // NOTE:5
+j    return Pratt_ParsePrecedence(parser, PREC_COMMA); // NOTE: May need to change the starting precedence.5
+4// NOTE: May need to change the starting precedence.5
+6    return Pratt_ParsePrecedence(parser, PREC_COMMA); 5
+!    // Lexer_PrintTokens(&lexer);
+!    // Lexer_PrintTokens(&lexer);
+D    [TOKEN_STAR]          = {NULL,         Pratt_Binary, PREC_MULT},5
+@    [TOKEN_]          = {NULL,         Pratt_Binary, PREC_MULT},5
+E    [TOKEN_SLASH]          = {NULL,         Pratt_Binary, PREC_MULT},5
+C    [TOKEN_PLUS]          = {NULL,         Pratt_Binary, PREC_ADD},5
+?    [TOKEN_]          = {NULL,         Pratt_Binary, PREC_ADD},5
+D    [TOKEN_MINUS]          = {NULL,         Pratt_Binary, PREC_ADD},5
+        // NOTE: Error.5
+            // NOTE: Error. ?5
+        return NULL;5
+        return ;5
+        return Make_;5
+        return ;5
+        printf("foo\n");5
+Expr_Make(ExprType type)5
+Expr_Make (ExprType type)5
+3Expr_MakeBinary(Expr *left, Token *op, Expr *right)5
+(    Expr *expr = Expr_Make(EXPR_BINARY);5
+"    Expr *expr = Expr_Make(EXPR_);5
+     expr->as.binary.left = left;
+    expr->as.binary.op = op;5
+"    expr->as.binary.right = right;5
+-Expr_Make(Expr *left, Token *op, Expr *right)5
+2Expr_MakeError(Expr *left, Token *op, Expr *right)5
+%Expr_MakeError(Expr *left, Token *op)5
+Expr_MakeError(Token *op)5
+Expr_MakeError(Token *p)5
+Expr_MakeError(Token *)5
+    
+    expr->as.5
+    expr->as.5
+    expr->as.Error.5
+!    expr->as.Error.value = token;5
+C        return Expr_MakeBinary(Expr *left, Token *op, Expr *right);5
+!        return Expr_MakeBinary();5
+        return Expr_Make();5
+         return Expr_MakeError();5
+-        return Expr_MakeError(Peek(parser,));5
++        Lexer_PrintToken(Peek(parser, -1));5
+    
+K    PrattParser *prefixRule = Pratt_GetRule(Advance(parser)->type)->prefix;5
+    Token *token = 
+"    Token *token = Advance(parser)5
+<    PrattParser *prefixRule = Pratt_GetRule(->type)->prefix;5
+0        return Expr_MakeError(Peek(parser, -1));5
+         return Expr_MakeError();5
+/            Lexer_PrintToken(Peek(parser, -1));5
+            Lexer_PrintToken();5
+            return NULL;5
+            return 5
+/            return Expr_MakeError(Token *token)5
+#            return Expr_MakeError()5
+(            return Expr_MakeError(token)5
+$            Lexer_PrintToken(token);5
+         Lexer_PrintToken(token);5
+#        // Lexer_PrintToken(token);5
+    printf("\n");
+    
+    lexer.5
+    
+#    Lexer_PrintTokens(Lexer *lexer)5
+    Lexer_PrintTokens(lexer)5
+    Lexer_PrintTokens(&lexer)5
+    Lexer_PrintTokens(&lexer);5
+!    // Lexer_PrintTokens(&lexer);5
+    lexer.current = 0;5
+    lexer.current = ;5
+    lexer.current = lexer.;5
+    lexer.current = lexer.s;5
+    Lexer_PrintTokens(&lexer);5
+!    // Lexer_PrintTokens(&lexer);5
+     lexer.current = lexer.start;5
+#    lexer.current = lexer.start = ;5
+    
+    lexer.5
+    lexer.li5
+(    lexer.current = lexer.start = input;5
+.    lexer.current = lexer.lexer.start = input;5
+    
+    lexer.5
+    lexer.line = 15
+4    // Expr *expr = Parser_ParseExpression(&parser);5
+2    Expr_Visit(expr, MakeVisitor("bin/sexpr.so"));
+    printf("\n");5
+,            printf("Err: No infix rule.\n");5
+)        printf("Err: No prefix rule.\n");5
+    // switch (tokenType) {
+     // case TOKEN_PLUS:   break;
+     // case TOKEN_MINUS:  break;
+     // case TOKEN_STAR:   break;
+     // case TOKEN_SLASH:  break;
+'    // default: return; // Unreachable.
+    // }5
+*    // Lexer_PrintToken(Peek(parser, -1));5
+&    Token *opToken = Peek(parser, -1);
+3    ParseRule *rule = Pratt_GetRule(opToken->type);
+1    return Expr_MakeBinary(NULL, opToken, right);5
+Pratt_Parser (Pratt_Unry)5
+Pratt_Parser (Pratt_Unary)5
+Pratt_Parser (Pratt_Unary)5
+PRATT_PARSER 5
+    5
+	    Token5
+F    Expr *right = Pratt_ParsePrecedence(parser, rule->precedence + 1);5
+@    Expr *= Pratt_ParsePrecedence(parser, rule->precedence + 1);5
+E    Expr *expr = Pratt_ParsePrecedence(parser, rule->precedence + 1);5
+    
+    return MakeUnary5
+    return 5
+    return Expr_MakeLiteral5
+    return Expr_Make5
+    return Expr_MakeUnary()5
+    return Expr_Make()5
+    return Expr_MakeBi()5
+Expr *
+Expr_MakeError(Token *token)
+'    Expr *expr = Expr_Make(EXPR_ERROR);
+!    expr->as.error.value = token;
+    return expr;
+3Expr_MakeBinary(Expr *left, Token *op, Expr *right)5
+-Expr_Make(Expr *left, Token *op, Expr *right)5
+2Expr_MakeUnary(Expr *left, Token *op, Expr *right)5
+     expr->as.binary.left = left;5
+    expr->as.binary.op = op;5
+    expr->as..op = op;5
+"    expr->as.binary.right = right;5
+    expr->as..right = right;5
+(    Expr *expr = Expr_Make(EXPR_BINARY);5
+"    Expr *expr = Expr_Make(EXPR_);5
+    return Expr_MakeBinary()5
+    return Expr_Make()5
+    return Expr_MakeUnary()5
+    return Expr_MakeUnary();5
+"    return Expr_MakeUnary(token,);5
+A    Expr *expr = Pratt_ParsePrecedence(parser, rule->precedence);
+'    return Expr_MakeUnary(token, expr);5
+$    Token *token = Peek(parser, -1);
+1    ParseRule *rule = Pratt_GetRule(token->type);
+(    return Expr_MakeUnary(token, right);5
+$    Token *token = Peek(parser, -1);
+1    ParseRule *rule = Pratt_GetRule(token->type);
+/    return Expr_MakeBinary(NULL, token, right);5
+C    [TOKEN_MINUS]         = {NULL,         Pratt_Binary, PREC_ADD},5
+?    [TOKEN_MINUS]         = {,         Pratt_Binary, PREC_ADD},5
+D    [TOKEN_MINUS]         = {unary,         Pratt_Binary, PREC_ADD},5
+?    [TOKEN_MINUS]         = {,         Pratt_Binary, PREC_ADD},5
+J    [TOKEN_MINUS]         = {Pratt_Unary,         Pratt_Binary, PREC_ADD},5
+I    [TOKEN_MINUS]         = {Pratt_Unary,        Pratt_Binary, PREC_ADD},5
+H    [TOKEN_MINUS]         = {Pratt_Unary,       Pratt_Binary, PREC_ADD},5
+G    [TOKEN_MINUS]         = {Pratt_Unary,      Pratt_Binary, PREC_ADD},5
+F    [TOKEN_MINUS]         = {Pratt_Unary,     Pratt_Binary, PREC_ADD},5
+E    [TOKEN_MINUS]         = {Pratt_Unary,    Pratt_Binary, PREC_ADD},5
+D    [TOKEN_MINUS]         = {Pratt_Unary,   Pratt_Binary, PREC_ADD},5
+B    Expr *right = Pratt_ParsePrecedence(parser, rule->precedence);5
+F    Expr *right = Pratt_ParsePrecedence(parser, rule->precedence - 1);5
+F    Expr *right = Pratt_ParsePrecedence(parser, rule->precedence = 1);5
+F    Expr *right = Pratt_ParsePrecedence(parser, rule->precedence + 1);5
+2    Expr *right = Pratt_ParsePrecedence(parser, );5
+8    Expr *right = Pratt_ParsePrecedence(parser, PREC_U);5
+        // {"", TOKEN_},
+        // {"", TOKEN_},
+        // {"", TOKEN_},5
+        {"", TOKEN_},5
+        {"&", TOKEN_},5
+        {"&", TOKEN_AM},5
+        {"", TOKEN_},5
+        {"!", TOKEN_},5
+        {"", TOKEN_},5
+D    [TOKEN_SLASH]         = {NULL,         Pratt_Binary, PREC_MULT},5
+?    [TOKEN_]         = {NULL,         Pratt_Binary, PREC_MULT},5
+A    [TOKEN_BA]         = {NULL,         Pratt_Binary, PREC_MULT},5
+@    [TOKEN_A]         = {NULL,         Pratt_Binary, PREC_MULT},5
+D    [TOKEN_SLASH]         = {NULL,         Pratt_Binary, PREC_MULT},5
+?    [TOKEN_]         = {NULL,         Pratt_Binary, PREC_MULT},5
+?    [TOKEN_]         = {NULL,         Pratt_Binary, PREC_MULT},5
+B    [TOKEN_AMP]         = {NULL,         Pratt_Binary, PREC_MULT},5
+C    [TOKEN_BANG]         = {NULL,         Pratt_Binary, PREC_MULT},5
+D    [TOKEN_BANG]          = {NULL,         Pratt_Binary, PREC_MULT},5
+D    [TOKEN_AMP]           = {NULL,         Pratt_Binary, PREC_MULT},5
+@    [TOKEN_BANG]          = {,         Pratt_Binary, PREC_MULT},
+@    [TOKEN_AMP]           = {,         Pratt_Binary, PREC_MULT},
+K    [TOKEN_BANG]          = {Pratt_Unary,         Pratt_Binary, PREC_MULT},5
+B    [TOKEN_BANG]          = {Pratt_Unary,Pratt_Binary, PREC_MULT},5
+K    [TOKEN_AMP]           = {Pratt_Unary,         Pratt_Binary, PREC_MULT},5
+B    [TOKEN_AMP]           = {Pratt_Unary,Pratt_Binary, PREC_MULT},5
+D    [TOKEN_AMP]           = {Pratt_Unary,  Pratt_Binary, PREC_MULT},5
+3    ParseRule *rule = Pratt_GetRule(opToken->type);5
+@    [TOKEN_AMP]           = {Pratt_Unary,  Pratt_Binary, PREC_},5
+;    [TOKEN_AMP]           = {Pratt_Unary,  Pratt_Binary, },5
+D    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_MULT},5
+@    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_},5
+D    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE},5
+N    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: 5
+P    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE(): 5
+O    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE): 5
+N    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: 5
+O    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: l5
+N    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: 5
+P    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE(): 5
+O    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE): 5
+N    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: 5
+]    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: Unsure or prece5
+]    [TOKEN_BANG]          = {Pratt_Unary,  Pratt_Binary, PREC_NONE}, // NOTE: Unsure of prece5
+*    // Lexer_PrintToken(Peek(parser, -1));
+    // switch (tokenType) {
+     // case TOKEN_PLUS:   break;
+     // case TOKEN_MINUS:  break;
+     // case TOKEN_STAR:   break;
+     // case TOKEN_SLASH:  break;
+'    // default: return; // Unreachable.
+    // }5
+#typedef PRATT_PARSER (PrattParser);
+    PrattParser *prefix;
+    PrattParser *infix;
+A    PrattParser *prefixRule = Pratt_GetRule(token->type)->prefix;
+C        PrattParser *infixRule = Pratt_GetRule(token->type)->infix;5
+%typedef PRATT_PARSER (PrattParserFn);
+    PrattParserFn *prefix;
+    PrattParserFn *infix;
+C    PrattParserFn *prefixRule = Pratt_GetRule(token->type)->prefix;
+E        PrattParserFn *infixRule = Pratt_GetRule(token->type)->infix;5
+=    table->as.pointer.binary  = dlsym(handle, "VisitBinary");5
+3    table->.binary  = dlsym(handle, "VisitBinary");5
+>    table->as.pointer.literal = dlsym(handle, "VisitLiteral");5
+<    table->as.pointer.unary   = dlsym(handle, "VisitUnary");5
+<    table->as.pointer.error   = dlsym(handle, "VisitError");5
+:    lexer.current = lexer.lineStart = lexer.start = input;
+    lexer.line = 1;
+    Lexer_PrintTokens(&lexer);
+#typedef PRATT_PARSER (PrattParser);
+    PrattParser *prefix;
+    PrattParser *infix;
+A    PrattParser *prefixRule = Pratt_GetRule(token->type)->prefix;
+C        PrattParser *infixRule = Pratt_GetRule(token->type)->infix;5
+PRATT_PARSER (Pratt_Unary)
+PRATT_PARSER (Pratt_Binary)
+PRATT_PARSER (Pratt_Number)
+%typedef PRATT_PARSER (PrattParselet);
+5#define PRATT_PARSER(name) Expr *name(Parser *parser)5
+    lexer.line = 1;5
+    (lexer.line = 1;5
+    (lexer.line) = 1;5
+    lexer.line) = 1;5
+    lexer.line = 1;5
+    (int) lexer.line = 1;5
+    ()(int) lexer.line = 1;5
+    ((int) lexer.line = 1;5
+    ((int) lexer.line) = 1;5
+    ((int) lexer.line = 1;5
+    (int) lexer.line = 1;5
+    int) lexer.line = 1;5
+    nt) lexer.line = 1;5
+    t) lexer.line = 1;5
+    ) lexer.line = 1;5
+     lexer.line = 1;5
+    int i = 
+    
+    int i = 1 + (int) -x5
+    int i = 1 + (int) -x;5
+    int i = 1 + (int) -;5
+    
+    i = 1 + (2) - x5
+    i = 1 + (2) - i5
+    
+    int x = 105
+    int i = 1 + (int) -i;5
+    int i = 1 + (int) -;5
+    int i = 1 + (int) -10;5
+    1 + (int) -10;5
+     printf("%d\n",1 + (int) -10;5
+!    printf("%d\n", 1 + (int) -10;5
+"    printf("%d\n", 1 + (int) -10);5
+    printf("%d\n", 
+    i = 1 + (2) - i;5
+#    printf("%d\n", i = 1 + (2) - i;5
+$    printf("%d\n", i = 1 + (2) - i);5
+$    printf("%d\n", i = 1 + (2) - x);5
+"    printf("%d\n", 1 + (int) -10);5
+(    printf("%d\n", 1 + (const int) -10);5
+"    printf("%d\n", 1 + (int) -10);5
+    printf("%d\n", 1 + () -10);5
+"    printf("%d\n", 1 + (+ 3) -10);5
+"    printf("%d\n", 1 + (- 3) -10);5
+!    printf("%d\n", 1 + ( 3) -10);5
+     printf("%d\n", 1 + (3) -10);5
+    printf("%d\n", 1 + 3) -10);5
+    printf("%d\n", 1 + 3 -10);5
+    printf("%d\n", 1 + +3 -10);5
+    printf("%d\n", 1 + 3 -10);5
+    printf("%d\n", 1 + (3 -10);5
+     printf("%d\n", 1 + (3) -10);5
+    printf("%d\n", 1 + () -10);5
+    // Token current;
+    // Token previous;5
+-    parser->tokens = Lexer_ScanTokens(lexer);5
+    Lexer_ScanTokens(lexer);5
+    Lexer_ScanTokens(lexer,);5
+-    Token **tokens; // stb_ds Dynamic Array *5
+,    Lexer_ScanTokens(lexer, parser->tokens);5
+)    return stbds_arrlen(*parser->tokens);5
+%    return &(*parser->tokens)[index];5
+%    return &(*parser->tokens)[index];5
+,    Token *tokens; // stb_ds Dynamic Array *5
++    Token *tokens; // stb_ds Dynamic Array 5
+    
+    printf("%p\n")5
+    printf("%p\n",)5
+    printf("%p\n", )5
+    printf("%p\n",# )5
+    printf("%p\n", )5
+    printf("%p\n", &parser0>)5
+    printf("%p\n", &parser0>)5
+    printf("%p\n", &parser->)5
+#    printf("%p\n", &parser->tokens)5
+$    printf("%p\n", &parser->tokens);5
+#    printf("%p\n", parser->tokens);
+#    printf("%p\n", parser->tokens);
+#    printf("%p\n", parser->tokens);
+#    printf("%p\n", parser->tokens);
+$    printf("%p\n", &parser->tokens);5
+#    printf("%p\n", parser->tokens);5
+-    Lexer_ScanTokens(lexer, &parser->tokens);5
+    
+    parser->to5
+,    Lexer_ScanTokens(lexer, parser->tokens);5
+-    Lexer_ScanTokens(lexer, *parser->tokens);5
+    printf("%p\n", parser);
+$    printf("%p\n", &parser->tokens);
+#    printf("%p\n", parser->tokens);5
+    parser->current = 0;
+    parser->current = 0;
+    parser->current = 0;
+    parser->current = 0;
+    Token *identifier;5
+    
+    switch (2)5
+    switch (1)5
+        5
+    switch (x)
+    {
+        case x: 1;
+    }5
+%Parser_ParseStatement(Parser *parser)5
+    P5
+    Parser5
+    5
+void5
+// void
+*// Parser_ParseDeclaration(Parser *parser)
+// {
+0//     CType *cType = calloc(1, sizeof (CType));
+*//     bool hasExplicitSignedness = false;
+.//     // Token *tokenStart = Peek(parser, 0);
+//     for (;;)
+//     {
+;//         if (Match(parser, TOKEN_UNSIGNED, TOKEN_SIGNED))
+//         {
+)//             if (hasExplicitSignedness)
+//             {
+"//                 // TODO: Error.
+//             }
+://             if (cType->typeSpecifier == TYPE_SPEC_CHAR)
+//             {
+D//                 cType->as.arithmetic.type = ARITH_TYPE_SPEC_CHAR;
+//             }
+;//             cType->typeSpecifier = TYPE_SPEC_ARITHMETIC;
+5//             // Lexer_PrintToken(Peek(parser, -1));
+V//             cType->as.arithmetic.isSigned = Peek(parser, -1)->type == TOKEN_SIGNED;
+,//             hasExplicitSignedness = true;
+//         }
+-//         else if (Match(parser, TOKEN_INT))
+//         {
+H//             if (cType->as.arithmetic.type != ARITH_TYPE_SPEC_SHORT ||
+G//                 cType->as.arithmetic.type != ARITH_TYPE_SPEC_LONG ||
+J//                 cType->as.arithmetic.type != ARITH_TYPE_SPEC_LONG_LONG)
+//             {
+?//                 cType->typeSpecifier = TYPE_SPEC_ARITHMETIC;
+C//                 cType->as.arithmetic.type = ARITH_TYPE_SPEC_INT;
+.//                 if (!hasExplicitSignedness)
+//                 {
+<//                     cType->as.arithmetic.isSigned = true;
+//                 }
+//             }
+//         }
+.//         else if (Match(parser, TOKEN_CHAR))
+//         {
+)//             if (hasExplicitSignedness)
+//             {
+I//                 if (cType->as.arithmetic.type != ARITH_TYPE_SPEC_NONE)
+//                 {
+&//                     // TODO: Error.
+//                 }
+D//                 cType->as.arithmetic.type = ARITH_TYPE_SPEC_CHAR;
+//             }
+//             else
+//             {
+>//                 if (cType->typeSpecifier != TYPE_SPEC_NONE)
+//                 {
+&//                     // TODO: Error.
+//                 }
+9//                 cType->typeSpecifier = TYPE_SPEC_CHAR;
+//             }
+//         }
+//         else
+//         {
+&//             goto parse_declaration;
+//         }
+//     }
+// parse_declaration: {}
+,//     // Declaration(parser,  cType, true);
+,//     // Lexer_PrintToken(Peek(parser, 0));
+//     dcl(parser);
+8//     if (cType->typeSpecifier == TYPE_SPEC_ARITHMETIC)
+//     {
+-//         if (cType->as.arithmetic.isSigned)
+//         {
+//             printf("i");
+//         }
+//         else
+//         {
+//             printf("u");
+//         }
+A//         if (cType->as.arithmetic.type == ARITH_TYPE_SPEC_CHAR)
+//         {
+//             printf("8");
+//         }
+E//         else if (cType->as.arithmetic.type == ARITH_TYPE_SPEC_INT)
+//         {
+//             printf("32");
+//         }
+//     }
+7//     else if (cType->typeSpecifier == TYPE_SPEC_CHAR)
+//     {
+//         printf("c8");
+//     }
+// }5
+TypeQualifier;
+     TypeQualifier typeQualifier;5
+StorageSpecifier;
+&    StorageSpecifier StorageSpecifier;5
+// void dcl(Parser *parser);
+// void dirdcl(Parser *parser);
+0// void Parser_ParseDeclaration(Parser *parser);
+// void
+// dcl(Parser *parser)
+// {
+//     int pointerCount = 0;
+(//     while (Match(parser, TOKEN_STAR))
+//     {
+//         pointerCount += 1;
+//     }
+//     dirdcl(parser);
+-//     for (int i = 0; i < pointerCount; ++i)
+//     {
+//         printf("^");
+//     }
+// }
+// void
+// dirdcl(Parser *parser)
+// {
+(//     if (Match(parser, TOKEN_L_PAREN))
+//     {
+//         dcl(parser);
+*//         Consume(parser, TOKEN_R_PAREN);
+//     }
+0//     else if (Match(parser, TOKEN_IDENTIFIER))
+//     {
+//     }
+//     else
+//     {
+//         // TODO: Error.
+//     }
+//     for (;;)
+//     {
+,//         if (Match(parser, TOKEN_L_PAREN))
+//         {
+//             printf("fn(");
+///             Parser_ParseDeclaration(parser);
+//             printf(") -> ");
+.//             Consume(parser, TOKEN_R_PAREN);
+//         }
+3//         else if (Match(parser, TOKEN_L_BRACKET))
+//         {
+<//             Token *token = Consume(parser, TOKEN_NUMBER);
+=//             printf("[%.*s]", token->length, token->start);
+0//             Consume(parser, TOKEN_R_BRACKET);
+//         }
+//         else
+//         {
+//             break;
+//         }
+//     }
+// }5
+StorageSpecifiers;
+'    StorageSpecifiers StorageSpecifier;5
+!    TypeQualifiers typeQualifier;5
+-    CTypeModificationNode *typeModifications;5
+    Parser parser;5
+    struct Parser parser;5
+typedef struct5
+    Parser parser;5
+    struct Parser parser;5
+    const struct Parser parser;5
+typedef enum5
+const typedef enum5
+typedef enum
+    CTYPE_NODE_IDENTIFIER,
+    CTYPE_NODE_POINTER,
+    CTYPE_NODE_ARRAY,
+    CTYPE_NODE_FUNCTION,
+CTypeModificationType;
+typedef struct
+CTypeModificationNode
+    CTypeModificationType type;
+	    union
+    {
+        struct
+	        {
+            Token *token;
+	        }
+        identifier;
+        struct
+	        {
+            u64 pointerCount;
+F            struct CTypeModificationNode *subDeclarator; // declarator
+	        }
+        pointer;
+        struct
+	        {
+            u64 objectCount;
+L            struct CTypeModificationNode *subDeclarator; // noptr-declarator
+	        }
+        array;
+        struct
+	        {
+L            struct CTypeModificationNode *subDeclarator; // noptr-declarator
+             //  NOTE: Unfinised.
+	        }
+        function;
+    }
+    as;
+CTypeModificationNode;
+typedef enum
+    TYPE_SPEC_NONE,
+    TYPE_SPEC_VOID,
+    TYPE_SPEC_CHAR,
+    TYPE_SPEC_ARITHMETIC,
+    TYPE_SPEC_TYPEDEF,
+    TYPE_SPEC_STRUCT,
+    TYPE_SPEC_UNION,
+    TYPE_SPEC_ENUM,
+TypeSpecifier;
+typedef enum
+    STORAGE_SPEC_NONE,
+    STORAGE_SPEC_TYPEDEF,
+    STORAGE_SPEC_REGISTER,
+    STORAGE_SPEC_STATIC,
+StorageSpecifier;
+typedef enum
+!    TYPE_QUALIF_NONE      = 0x00,
+!    TYPE_QUALIF_CONST     = 0x01,
+!    TYPE_QUALIF_VOLATILE  = 0x02,
+!    TYPE_QUALIF_RESTRICT  = 0x04,
+TypeQualifiers;
+typedef enum
+    ARITH_TYPE_SPEC_NONE,
+    ARITH_TYPE_SPEC_CHAR,
+    ARITH_TYPE_SPEC_SHORT,
+    ARITH_TYPE_SPEC_INT,
+    ARITH_TYPE_SPEC_LONG,
+    ARITH_TYPE_SPEC_LONG_LONG,
+    ARITH_TYPE_SPEC_FLOAT,
+    ARITH_TYPE_SPEC_DOUBLE,
+     ARITH_TYPE_SPEC_LONG_DOUBLE,
+ArithmeticTypeSpecifier;
+typedef struct
+     TypeSpecifier typeSpecifier;
+&    StorageSpecifier StorageSpecifier;
+"    TypeQualifiers typeQualifiers;
+	    union
+    {
+        struct
+	        {
+)            ArithmeticTypeSpecifier type;
+            bool isSigned;
+	        }
+        arithmetic;
+    }
+    as;
+$    CTypeModificationNode *typeMods;
+    Token *ident;
+CType;5
+)Parser_Init(Parser *parser, Lexer *lexer)5
+*Parser_Initi(Parser *parser, Lexer *lexer)5
+    struct Parser parser;5
+typedef struct Parser
+*    Token *tokens; // stb_ds Dynamic Array
+    u64 current;
+Parser;
+TokensLength(Parser *parser)
+(    return stbds_arrlen(parser->tokens);
+Token *
+ Peek(Parser *parser, u64 offset)
+)    u64 index = parser->current + offset;
+    if (index < 0)
+    {
+        return NULL;
+    }
+&    if (index >= TokensLength(parser))
+    {
+        return NULL;
+    }
+$    return &(parser->tokens)[index];
+bool
+IsAtEnd(Parser *parser)
+.    return Peek(parser, 0)->type == TOKEN_EOF;
+Token *
+Advance(Parser *parser)
+     u64 index = parser->current;
+    if (!IsAtEnd(parser))
+    {
+         index = parser->current;
+        parser->current += 1;
+    }
+$    return &(parser->tokens)[index];
+s#define Match(parser, ...) MatchImpl(parser, (TokenType[]){__VA_ARGS__}, ArrayCount (((TokenType[]){__VA_ARGS__})))
+bool
+:MatchImpl(Parser *parser, TokenType tokenTypes[], u64 len)
++    TokenType type = Peek(parser, 0)->type;
+!    for (u64 i = 0; i < len; ++i)
+    {
+"        if (tokenTypes[i] == type)
+	        {
+            Advance(parser);
+            return true;
+	        }
+    }
+    return false;
+Token *
+,Consume(Parser *parser, TokenType tokenType)
+#    Token *token = Peek(parser, 0);
+!    if (tokenType != token->type)
+    {
+        // TODO: Error.
+    }
+    Advance(parser);
+    return token;
+#include "Hal/types.h"5
+#include "Hal/.h"
+#include "Hal/.typesh"5
+#include "Hal/h"5
+#include "Hal/Parser.h"5
+#include "Hal/Parser.c"5
+ #define HAL_LEXER_IMPLEMENTATION
+#include "Hal/lexer.c"5
+#include "Hal/parser.c"
+#include "Hal/parser.c"
+#include "Hal/parser.c"
+#include "Hal/parser.c"
+#include "Hal/parser.c"
+#include "Hal/parser.c"
+#// #define HAL_LEXER_IMPLEMENTATION
+// #include "Hal/lexer.c"5
+#include "Hal/parser.c"5
+ #define HAL_LEXER_IMPLEMENTATION5
+#define HAL__IMPLEMENTATION5
+ #define HAL_LEXER_IMPLEMENTATION
+#include "Hal/lexer.c"5
+#include "Hal/types.h"
+#include "Hal/types.h"
+#include "Hal/types.h"
+#include "Hal/types.h"
+!#define HAL_PARSER_IMPLEMENTATION5
+#define HAL_P_IMPLEMENTATION5
+#define HAL__IMPLEMENTATION
+#include "Hal/parser.c"5
+!#define HAL_PARSER_IMPLEMENTATION5
+#define HAL__IMPLEMENTATION5
+#include "Hal/parser.c"5
+#include "Hal/.c"5
+ #define HAL_LEXER_IMPLEMENTATION
+#include "Hal/lexer.c"5
+!#define HAL_PARSER_IMPLEMENTATION
+#include "Hal/parser.c"5
+    table->handle = handle;5
+typedef struct Parser5
+,    size_t index = parser->current + offset;5
+%    index = parser->current + offset;5
+size_t5
+    size_t current;5
+    current;5
+    5
+} Precedence;5
+typedef enum {5
+enum {5
+typedef struct5
+PRATT_PARSELET (Pratt_Binary)5
+PRATT_PARSELET (Pratt_Number)5
+PRATT_PARSELET (Pratt_Unary)5
+PRATT_PARSELET(Pratt_Unary)5
+PRATT_PARSELET(Pratt_Binary)5
+PRATT_PARSELET(Pratt_Number)5
++Expr *Pratt_ParseExpression(Parser *parser)5
+    int x = 10;
+"    printf("%d\n", 1 + (int) -10);
+     printf("%d\n", 1 + (2) - x);
+(    // Parser_ParseDeclaration(&parser);5
+)    / / Parser_ParseDeclaration(&parser);5
+    //5
+    /5
+    5
+   5
+    
+    Arena *arena;5
+    Arena_Init(&arena)5
+    Arena *arena;5
+    Lexer_Init(&lexer, input);5
+    Lexer_Init(&lexer, input,);5
+)    Lexer_RegisterAllTokenTables(&lexer);5
+*    Lexer_RegisterAllTokenTables(&lexer,);5
+Z    Lexer_RegisterTokenTable(&lexer, tokenTableKeywords, ArrayCount (tokenTableKeywords));5
+[    Lexer_RegisterTokenTable(&lexer, tokenTableKeywords, ArrayCount (tokenTableKeywords),);5
+    return NULL;5
+    return NULL; // TODO: 5
+!#define HAL_FILEIO_IMPLEMENTATION5
+#define HAL_F_IMPLEMENTATION5
+#define HAL__IMPLEMENTATION5
+#include "Hal/fileio.c"5
+#include "Hal/.c"5
+    
+    printf("%p\n",)5
+    printf("%p\n", arena.data)5
+    printf("%p\n", arena.data);5
+"    printf("%p %d\n", arena.data);5
+#    printf("%p %d\n", arena.data,);5
+#include <stdbool.h>5
+)    printf("%p %d\n", arena.data, errno);5
+    printf("%p %d\n", , errno);5
+%    printf("%p %d\n", length, errno);5
+$    printf("% %d\n", length, errno);5
+&    printf("%lu %d\n", length, errno);5
+%    printf("%u %d\n", length, errno);5
+$    printf("% %d\n", length, errno);5
+%    printf("%p %d\n", length, errno);5
+9    printf("%p %d\n", arena-data + arena->length, errno);5
+A    printf("%p %d\n", (char *)arena-data + arena->length, errno);5
+B    printf("%p %d\n", (char *)arena->data + arena->length, errno);5
+A    printf("%p %d\n", (char *)arena>data + arena->length, errno);5
+@    printf("%p %d\n", (char *)arenadata + arena->length, errno);5
+A    printf("%p %d\n", (char *)arena.data + arena->length, errno);5
+@    printf("%p %d\n", (char *)arena.data + arena>length, errno);5
+?    printf("%p %d\n", (char *)arena.data + arenalength, errno);5
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);5
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);5
+    
+    for (u32 i = 0;)5
+    for (u32 i = 0; i < 100;)5
+!    for (u32 i = 0; i < 100; ++i)5
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);5
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);5
+Arena_Init(&arena);
+%printf("%p %d\n", arena.data, errno);5
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);5
+!    for (u32 i = 0; i < 100; ++i)5
+-        printf("%p %d\n", arena.data, errno);5
+0        printf("%d,%p %d\n", arena.data, errno);5
+1        printf("%d: %p %d\n", arena.data, errno);5
+        
+        if (arena.)5
+            
+        if (arena.data == NULL)5
+    
+    char *p = malloc()5
+    char *p = malloc(125)5
+    
+    printf("%d\n",)5
+    printf("%d\n", p % 125)5
+    printf("%d\n", p % 125);5
+!    printf("%d\n", (u64(p % 125);5
+!    printf("%d\n", (u64)p % 125);5
+!    printf("%l\n", (u64)p % 125);5
+%    for (u32 i = 0; i < 1000000; ++i)
+    {
+        Arena_Init(&arena);
+4        printf("%d: %p %d\n", i, arena.data, errno);
+        if (arena.data == NULL)
+	        {
+            break;
+	        }
+    }5
+    //     Arena_Init(&arena);5
+    
+    for (u32 i = 0;)5
+    for (u32 i = 0; 0 < 100;)5
+        
+    char *p = malloc(125);
+"    printf("%lu\n", (u64)p % 125);
+    char *p = malloc(125);
+"    printf("%lu\n", (u64)p % 125);
+        char *p = malloc(125);
+&        printf("%lu\n", (u64)p % 125);
+        char *p = malloc(125);
+&        printf("%lu\n", (u64)p % 125);
+!    for (u32 i = 0; 0 < 100; i++)5
+&        printf("%lu\n", (u64)p % 125);5
+#        printf("%lu\n", (u64)p % );5
+&        printf("%lu\n", (u64)p % 125);5
+$        printf("%lu\n", (u64)p % 8);5
+'        printf("2: %lu\n", (u64)p % 8);5
+'        printf("4: %lu\n", (u64)p % 8);5
+'        printf("3: %lu\n", (u64)p % 8);5
+'        printf("3: %lu\n", (u64)p % 4);5
+'        printf("2: %lu\n", (u64)p % 8);5
+'        printf("4: %lu\n", (u64)p % 8);5
+'        printf("3: %lu\n", (u64)p % 8);5
+&        printf("3: %lu\n", (u64)p % );5
+        char *p = malloc(125);5
+(        printf("3: %lu\n", (u64)p % 16);5
+'        printf("3: %lu\n", (u64)p % 6);5
+&        printf("3: %lu\n", (u64)p % );5
+(        printf("3: %lu\n", (u64)p % 32);5
+!    for (u32 i = 0; i < 100; i++)5
+    {
+        char *p = malloc(129);
+)        printf("1: %lu\n", (u64)p % 125);
+'        printf("2: %lu\n", (u64)p % 8);
+(        printf("3: %lu\n", (u64)p % 16);
+(        printf("4: %lu\n", (u64)p % 32);
+    }5
+!    for (i32 i = 0; i < 100; i++)5
+(    // for (u32 i = 0; i < 1000000; ++i)5
+main(i32 argc, c8 *argv[])5
+main(u32 argc, c8 *argv[])5
+(    // for (i32 i = 0; i < 1000000; ++i)
+    // {
+    //     Arena_Init(&arena);
+7    //     printf("%d: %p %d\n", i, arena.data, errno);
+"    //     if (arena.data == NULL)
+    //     {
+    //         break;
+    //     }
+    // }5
+        Arena_Init(&arena);5
+        if (arena.data == NULL)
+	        {
+            break;
+	        }5
+        
+        arena.5
+        arena5
+        5
+        Arena_Push(arena,)5
+"        Arena_Push(arena, sizeof )5
+        Arena_Push(arena, )5
+        Arena_Push(arena, 500)5
+        Arena_Push(arena, 500);5
+4        printf("%d: %p %d\n", i, arena.data, errno);5
+/        printf("%d: %p %d\n", i, arena.data, );5
+.        printf("%d: %p %d\n", i, arena.data );5
+-        printf("%d: %p %d\n", i, arena.data);5
+*        printf("%d: %p\n", i, arena.data);5
+         Arena_Push(&arena, 500);5
+         printf("%d: %p\n", i, );5
+!        printf("%d: %p\n", i, p);5
+"        printf("%d: %p\n", i, p,);5
+(        printf("%d: %p\n", i, p, p % 5);5
+        
+        i32 val = 315365
+*        void *p = Arena_Push(&arena, 500);5
+'        void *p = Arena_Push(&arena, );5
+(        void *p = Arena_Push(&arena, 3);5
+'        void *p = Arena_Push(&arena,3);5
+&        void *p = Arena_Push(&arena,);5
+*        void *p = Arena_Push(&arena,val );5
++        void *p = Arena_Push(&arena, val );5
+'        printf("%d: %p\n", i, p, p % );5
+(        printf("%d: %p\n", i, p, p % 8);5
++        printf("%d: %p %d\n", i, p, p % 8);5
+#include <stdio.h>
+/        printf("%d: %p %d\n", i, p, (ptrp % 8);5
+6        printf("%d: %p %d\n", i, p, (ptrdiff_t)p % 8);5
+6        printf("%d: %p %l\n", i, p, (ptrdiff_t)p % 8);5
+5        printf("%d: %p %\n", i, p, (ptrdiff_t)p % 8);5
+%    for (i32 i = 0; i < 1000000; ++i)5
+"    for (i32 i = 0; i < 1000; ++i)5
+!    for (i32 i = 0; i < 100; ++i)5
+     for (i32 i = 0; i < 10; ++i)
+    {
+        i32 val = 31536;
+*        void *p = Arena_Push(&arena, val);
+7        printf("%d: %p %ld\n", i, p, (ptrdiff_t)p % 8);5
+    }5
+#include "Hal/lexer.c"5
+ #define HAL_LEXER_IMPLEMENTATION5
+#// #define HAL_LEXER_IMPLEMENTATION5
+#include "Hal/lexerDOD.c"5
+#include "Hal/DOD.c"5
+#include "Hal/.c"5
+#include "Hal/lexer.c"5
+#include "Hal/.c"5
+2    Expr_Visit(expr, MakeVisitor("bin/sexpr.so"));5
+    
+    exit(0)5
+    exit(0);5
+    exit(0);5
+    exit(0);
+    exit(0);
+    exit(0);
+    exit(0);
+    exit(0);5
+    exit(0);5
+    exit(0);
+    exit(0);
+    exit(0);5
+5    // Expr_Visit(expr, MakeVisitor("bin/sexpr.so"));5
+        
+            {.}5
+            {"#"}5
+            {"#",}5
+            {"#", TOKEN_HASH}5
+            {"#", TOKEN_HASH},5
+(    c8 *input = Hal_ReadFile(inputPath);5
+    }5
+    cc8 testFile5
+    cc8 *testFile5
+(    cc8 *testFile = malloc(1000 * sizeo)5
+#    cc8 *testFile = malloc(1000 * )5
+0    cc8 *testFile = malloc(1000 * strlen(input))5
+    
+    k5
+1    cc8 *testFile = malloc(1000 * strlen(input));5
+    }5
+    int len = 
+    int len = strlen(input)5
+    int len = strlen(input);5
+    len = strlen(input);5
+    i64 len = strlen(input);5
+    u64 len = strlen(input);5
+$    cc8 *testFile = malloc(1000 * );5
+    5
+    strcpy()5
+    // 
+    printf("%d\n")5
+    printf("%d\n",)5
+    printf("%d\n", input)5
+    printf("%d\n", input);5
+2    Expr_Visit(expr, MakeVisitor("bin/sexpr.so"));5
+    printf("\n");5
+    Lexer_PrintTokens(&lexer);5
+    
+    for (int i = 0;)5
+    for (int i = 0; i < 1000;)5
+        
+        strcat(test)5
+        strcat(testFile,)5
+        strcat(testFile, input)5
+'    cc8 *testFile = malloc(1000 * len);5
+    printf("%s\n", input);5
+    printf("%s\n", input);5
+    printf("%s\n", );5
+    printf("%s\n", te);5
+    printf("%s\n", testFile);5
+    printf("%d\n", testFile);5
+    printf("%d\n", );5
+    printf("%d\n", 1000 * len);5
+    
+	    repea5
+    int repea5
+    it repea5
+    i repea5
+    i32 repea5
+&    c8 *testFile = malloc(1000 * len);5
+!    c8 *testFile = malloc(* len);5
+#    c8 *testFile = malloc(re* len);5
+,    c8 *testFile = malloc(repeatCount* len);5
+"    for (int i = 0; i < 1000; ++i)5
+    for (int i = 0; i < ; ++i)5
+     for (int i = 0; i < re; ++i)5
+     printf("%ld\n", 1000 * len);5
+    printf("%ld\n", * len);5
+    printf("%ld\n", re* len);5
+    i32 repeatCount = 10005
+    // strcpy()5
+'    printf("%ld\n", repeatCount * len);5
+!    // Lexer_PrintTokens(&lexer);
+    // {
+<    //     i32 len = stbds_arrlen(lexer.singleLineComments);
+(    //     for (i32 i = 0; i < len; ++i)
+    //     {
+;    //         printf("%s\n", lexer.singleLineComments[i]);
+    //     }
+    // }
+    // {
+;    //     i32 len = stbds_arrlen(lexer.multiLineComments);
+(    //     for (i32 i = 0; i < len; ++i)
+    //     {
+c    //         printf("%s %s\n", lexer.multiLineComments[i].start, lexer.multiLineComments[i].end);
+    //     }
+    // }5
+@    printf("%p %d\n", (char *)arena.data + arena.length, errno);5
+(    // Parser_ParseDeclaration(&parser);
+    // printf("\n");
+)    // Consume(&parser, TOKEN_SEMICOLON);
+    // int *foo[10];
+    // int (*bar)[10];
+    // int baz[10];
+    // bar = &baz;
+    // for (;0;)
+    // {
+1    //     Token token = Lexer_ScanToken(&lexer);
+.    //     if (token.type == TOKEN_EOF) break;
+$    //     Lexer_PrintToken(&token);
+    // }5
+:    lexer.current = lexer.lineStart = lexer.start = input;
+    lexer.line = 1;5
+!    // Lexer_PrintTokens(&lexer);5
+C    // printf("%p %d\n", (char *)arena.data + arena.length, errno);5
+    Parser parser;
+!    Parser_Init(&parser, &lexer);
+A    Expr *expr = Pratt_ParsePrecedence(&parser, PREC_ASSIGNMENT);5
+    // Parser parser;
+$    // Parser_Init(&parser, &lexer);5
+&    Lexer_Init(&lexer, input, &arena);5
+!    Lexer_Init(&lexer, , &arena);5
+#    Lexer_Init(&lexer, te, &arena);5
+-    c8 *testFile = malloc(repeatCount * len);
+         strcat(testFile, input);
+)    Lexer_Init(&lexer, testFile, &arena);5
+*    // printf("%ld\n", repeatCount * len);5
+    }5
+    
+    rdtsc()5
+    rdtscb()5
+    rdtsc()5
+    __rdtsc()5
+    __rdtsc();5
+#include <dlfcn.h>5
+#include <.h>5
+#include <errno.h>5
+#include <stdbool.h>5
+)    u64 index = parser->current + offset;5
+#Peek(Parser *parser, size_t offset)5
+Peek(Parser *parser, offset)5
+Peek(Parser *parser, ptoffset)5
+    clock_gettime()5
+    
+    timespec ts;5
+    clock_gettime();5
+#include <stddef.h>
+    clock_gettime(CLOCK_RE);5
+#    clock_gettime(CLOCK_REALTIME,);5
+&    clock_gettime(CLOCK_REALTIME, ts);5
+    struct timespec ts;5
+'    clock_gettime(CLOCK_REALTIME, &ts);5
+    struct timespec tsStart;5
+    struct timespec tsS;5
+    struct timespec ts;5
+,    clock_gettime(CLOCK_REALTIME, &tsStart);5
+'    clock_gettime(CLOCK_REALTIME, &ts);5
+    
+    o5
+    5
+    5
+   5
+    printf()5
+    printf();5
+    printf(tsE);5
+    printf(tsEnd.);5
+    printf(tsEnd.tv_sec - ts.);5
+"    printf(tsEnd.tv_sec - tsSta.);5
+$    printf(tsEnd.tv_sec - tsStart.);5
+*    printf(tsEnd.tv_sec - tsStart.tv_sec);5
+0    printf("%ld",tsEnd.tv_sec - tsStart.tv_sec);5
+1    printf("%ld", tsEnd.tv_sec - tsStart.tv_sec);5
+5    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec);5
+6    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec,);5
+?    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec, (tsEnd.));5
+L    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec, (tsEnd.tv_nsec - tsS));5
+Q    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec, (tsEnd.tv_nsec - tsStart.));5
+X    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec, (tsEnd.tv_nsec - tsStart.tv_nsec));5
+#include <bits/time.h>5
+#include <time.h>5
+b    printf("%ld %ld", tsEnd.tv_sec - tsStart.tv_sec, (tsEnd.tv_nsec - tsStart.tv_nsec) / 1000000);5
+    Parser parser;5
+    struct timespec tsStart;
+,    clock_gettime(CLOCK_REALTIME, &tsStart);5
+    struct timespec tsEnd;
+*    clock_gettime(CLOCK_REALTIME, &tsEnd);5
+d    printf("%ld %ld\n", tsEnd.tv_sec - tsStart.tv_sec, (tsEnd.tv_nsec - tsStart.tv_nsec) / 1000000);5
+    volatile Parser parser;5
+    volatile Parser parser;5
+.    c8 *testInput = malloc(repeatCount * len);5
+(    c8 *testInput = (repeatCount * len);5
+.    c8 *testInput = calloc(repeatCount * len);5
+0    c8 *testInput = calloc(1,repeatCount * len);5
+1    c8 *testInput = calloc(1, repeatCount * len);5
+0    c8 *testInput = calloc(, repeatCount * len);5
+3    c8 *testInput = calloc(len, repeatCount * len);5
+.    c8 *testInput = calloc(len, repeatCount );5
+-    c8 *testInput = calloc(len, repeatCount);5
+-    c8 *testInput = calloc(len( repeatCount);5
+-    c8 *testInput = calloc(len* repeatCount);5
+.    c8 *testInput = calloc(len * repeatCount);5
+!        strcat(testInput, input);5
+        (testInput, input);5
+    
+    c8 *p = tes5
+!        strcpy(testInput, input);5
+        strcpy(, input);5
+        
+        p += re5
+    }5
+    printf("%s|,")5
+    printf("%s",)5
+    printf("%s", )5
+    printf("%s", );5
+    printf("%s", tes);5
+    printf("%s", testInput);5
+    printf("%d", testInput);5
+#    printf("%d", strlen(testInput);5
+$    printf("%d", strlen(testInputa);5
+#    printf("%d", strlen(testInput);5
+$    printf("%d", strlen(testInput));5
+    
+    free(test)5
+    free(testInput)5
+    
+    free()5
+    5
+    Arena_DeInit(&arena)5
+    free(testInput);5
+    free();5
+    free(in);5
+)    cc8 *input = Hal_ReadFile(inputPath);5
+    
+void5
+    
+Parser_DeInit(Parser *parser)5
+    parser->tokens5
+     stbds_arrfree(parser->tokens5
+    Lexer_5
+	    Lexer5
+    // 
+    Parser_DeInit(&parser)5
+    
+    Lexer_DeInit(Lexer *lexer)5
+    Lexer_DeInit(parser-.)5
+     Lexer_DeInit(parser->tokens)5
+    Parser_DeInit(&parser);5
+    _DeInit(&parser);5
+    Lexer_DeInit(&parser);5
+    Lexer_DeInit(&);5
+2    Lexer_RegisterSingleLineComment(&lexer, "//");
+7    Lexer_RegisterMultiLineComment(&lexer, "/*", "*/");5
+5    // Lexer_RegisterSingleLineComment(&lexer, "//");
+:    // Lexer_RegisterMultiLineComment(&lexer, "/*", "*/");5
+#include "Hal/DOD.c"5
+#include "Hal/.c"5
+#include "Hal/cilcc.c"5
+#include "Hal/.c"5
+    free(testInput);
+    free(input);
+    Arena_DeInit(&arena);
+    Lexer_DeInit(&lexer);
+    Parser_DeInit(&parser);5
+#include "Hal/lexer.c"5
+#include "Hal/.c"5
+#include "Hal/DOD.c"5
+#include "Hal/.c"5
+#include "Hal/lexer.c"5
+#include "Hal/.c"5
+// Parser_DeInit(&parser);
+// aParser_DeInit(&parser);5
+    Lexer_De(&parser);5
+$    // Parser_Init(&parser, &lexer);5
+a    printf("%ld %ld\n", tsEnd.tv_sec - tsStart.tv_sec, (ts.tv_nsec - tsStart.tv_nsec) / 1000000);5
+f    printf("%ld %ld\n", tsEnd.tv_sec - tsStart.tv_sec, (tsStart.tv_nsec - tsStart.tv_nsec) / 1000000);5
+b    printf("%ld %ld\n", tsEnd.tv_sec - tsStart.tv_sec, (tsStart.tv_nsec - tsS.tv_nsec) / 1000000);5
+a    printf("%ld %ld\n", tsEnd.tv_sec - tsStart.tv_sec, (tsStart.tv_nsec - ts.tv_nsec) / 1000000);5
+d    printf("%ld %ld\n", tsEnd.tv_sec - tsStart.tv_sec, (tsStart.tv_nsec - tsEnd.tv_nsec) / 1000000);5
+#include "Hal/.c"5
+#include "Hal/lexer.c"5
+#include "Hal/.c"5
+#include "Hal/DOD.c"5
+        
+        5
+&        printf("%d: %p\n", i, arena.);5
+%    for (u32 i = 0; i < 1000000; ++i)
+    {
+        Arena_Init(&arena);
+4        printf("%d: %p %d\n", i, arena.data, errno);
+        if (arena.data == NULL)
+	        {
+            break;
+	        }
+    }5
+%    for (i32 i = 0; i < 1000000; ++i)5
+    Lexer_PrintTokens(&lexer);
+@    printf("%p %d\n", (char *)arena.data + arena.length, errno);5
+    Lexer_PrintTokens(&lexer);
+@    printf("%p %d\n", (char *)arena.data + arena.length, errno);5
+    Lexer_PrintTokens(&lexer);
+@    printf("%p %d\n", (char *)arena.data + arena.length, errno);5
+            }5
+    // Arena arena;
+(    // for (u32 i = 0; i < 1000000; ++i)
+    // {
+    //     Arena_Init(&arena);
+7    //     printf("%d: %p %d\n", i, arena.data, errno);
+"    //     if (arena.data == NULL)
+    //     {
+    //         break;
+    //     }
+    // }5
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);
+    Arena_Init(&arena);
+)    printf("%p %d\n", arena.data, errno);5
+    /
+(     / Parser_ParseDeclaration(&parser);5
+    Lexer_PrintTokens
+        (&lexer);5
+    Parser_Init
+        (&parser, &lexer);5
+    Parser_Init
+        (&parser, &lexer);5
+    Parser
+    parser;5
+struct 5
+^    Lint exer_RegisterTokenTable(&lexer, tokenTableKeywords, ArrayCount (tokenTableKeywords));5
+    Parser parser;5
+,    Lexer_ScanTokens(lexer, parser->tokens);5
+'#include <stdbool.h> #include <stdio.h>5
+!    printf("%d\n", 1  (+ 3) -10);5
+     printf("%d\n", 1 (+ 3) -10);5
+    exer.line = 1;5
+    lexer.= lexer.start;5
+)    return Pratt_ParsePrecedence(parser, 5
+    }5
+    {5
+5#define PRATT_PARSER(nwame) void name(Parser *parser)5
